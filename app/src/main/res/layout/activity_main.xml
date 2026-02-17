@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleUploadQuotaLeft"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="UploadQuotaLeft"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="40dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Input Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/inputCardUploadQuotaLeft"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="28dp"
+        app:cardCornerRadius="18dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardElevation="8dp"
+        app:layout_constraintTop_toBottomOf="@id/titleUploadQuotaLeft"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:gravity="center_horizontal">
+
+            <EditText
+                android:id="@+id/editTextUsedGB"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Used Quota (GB)"
+                android:background="@drawable/rounded_input"
+                android:padding="10dp"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="14dp"/>
+
+            <EditText
+                android:id="@+id/editTextLimitGB"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Quota Limit (GB)"
+                android:background="@drawable/rounded_input"
+                android:padding="10dp"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="14dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCalculateUploadQuotaLeft"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="CALCULATE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="19sp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Result Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/resultCardUploadQuotaLeft"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="28dp"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/inputCardUploadQuotaLeft"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/textUploadQuotaLeftResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Remaining quota will appear here."
+                android:textColor="@color/primary"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="10dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCopyUploadQuotaLeft"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="COPY"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="17sp"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnShareUploadQuotaLeft"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SHARE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="17sp"
+                android:layout_marginTop="6dp"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnResetUploadQuotaLeft"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="RESET"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="17sp"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
